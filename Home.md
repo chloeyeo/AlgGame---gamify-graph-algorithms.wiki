@@ -1,4 +1,4 @@
-# 📗 Welcome to My Project Wiki!
+# 📗 Welcome to AlgGame Project Wiki!
 
 As part of my academic journey at the University of Glasgow, I am developing a web application that gamifies graph algorithms through engaging visualisations.
 
