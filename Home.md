@@ -1,4 +1,4 @@
-# 📗 Welcome to AlgGame Project Wiki!
+# 🐅 Welcome to AlgGame Project Wiki!
 
 As part of my academic journey at the University of Glasgow, I am developing a web application that gamifies graph algorithms through engaging visualisations.
 
@@ -6,7 +6,7 @@ To learn more about the project, visit the [Project Information](link-to-project
 
 This app is being built using Next.js. For instructions on how to set it up and run it locally, check out the [Installation Wiki Page](link-to-installation-page).
 
-## 📄 Table of Contents
+## 🕮 Table of Contents
 
 Feel free to explore the sidebar on the right to navigate this wiki!
 
@@ -16,7 +16,7 @@ If you’re curious about the features of this project, take a look at the [User
 
 Interested in contributing? The [Developer Guide](link-to-developer-guide) contains valuable resources for developers.
 
-## 📚 Key Pages
+## ⚡ Key Pages
 
 - [Presentation](link-to-presentation-video) - A brief 10-minute video demonstrating the project.
 - [Dissertation](link-to-dissertation) - The dissertation completed for this project.
