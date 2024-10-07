@@ -6,7 +6,7 @@ To learn more about the project, visit the [Project Information](link-to-project
 
 This app is being built using Next.js. For instructions on how to set it up and run it locally, check out the [Installation Wiki Page](link-to-installation-page).
 
-## 🕮 Table of Contents
+## 📚 Table of Contents
 
 Feel free to explore the sidebar on the right to navigate this wiki!
 
